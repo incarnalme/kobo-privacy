@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Join my Kobo game</title>
+<style>body{margin:0;background:#102a52;color:#fff;font-family:system-ui,sans-serif;text-align:center;padding:48px 22px}h1{font-size:26px;margin:0 0 18px}
+.code{font:800 34px ui-monospace,monospace;letter-spacing:.14em;background:#fff;color:#102a52;border-radius:14px;padding:14px;display:inline-block}
+a,button{display:block;width:100%;max-width:320px;margin:14px auto 0;box-sizing:border-box;padding:15px;border-radius:14px;border:0;font:800 17px system-ui;text-decoration:none}
+#open{background:#f7a325;color:#1b1206}#copy,.store{background:#1e6fd9;color:#fff}p{opacity:.85;line-height:1.5}</style></head>
+<body><h1>You're invited to a Kobo game</h1>
+<div id="has"><div class="code" id="code"></div><a id="open" href="#">Open in Kobo</a><button id="copy">Copy code</button>
+<p>If nothing happens, open Kobo, tap Friends, then "Join a room" and enter this code.</p></div>
+<p id="none" hidden>This link has no room code. Ask your friend to share the invite again.</p>
+<a class="store" href="https://apps.apple.com/app/id6837553593">Get Kobo for iPhone</a>
+<script>var c=(location.hash.slice(1)||"").toUpperCase();if(!/^[A-Z0-9]{4,8}$/.test(c)){document.getElementById("has").hidden=true;document.getElementById("none").hidden=false}else{
+document.getElementById("code").textContent=c;document.getElementById("open").href="kobo://join/"+c;
+document.getElementById("copy").onclick=function(){var b=this;navigator.clipboard.writeText(c).then(function(){b.textContent="Copied"},function(){b.textContent="Press and hold the code to copy"})}}</script>
+</body></html>
