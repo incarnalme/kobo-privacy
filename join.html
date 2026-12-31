@@ -9,6 +9,7 @@ a,button{display:block;width:100%;max-width:320px;margin:14px auto 0;box-sizing:
 <p>If nothing happens, open Kobo, tap Friends, then "Join a room" and enter this code.</p></div>
 <p id="none" hidden>This link has no room code. Ask your friend to share the invite again.</p>
 <a class="store" href="https://apps.apple.com/app/id6837553593">Get Kobo for iPhone</a>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.greymatterapps.kobo">Get Kobo for Android</a>
 <script>var c=(location.hash.slice(1)||"").toUpperCase();if(!/^[A-Z0-9]{4,8}$/.test(c)){document.getElementById("has").hidden=true;document.getElementById("none").hidden=false}else{
 document.getElementById("code").textContent=c;document.getElementById("open").href="kobo://join/"+c;
 document.getElementById("copy").onclick=function(){var b=this;navigator.clipboard.writeText(c).then(function(){b.textContent="Copied"},function(){b.textContent="Press and hold the code to copy"})}}</script>
